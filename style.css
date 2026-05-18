@@ -1,0 +1,97 @@
+body {
+    background-color: #eaf1fc;
+    font-family:'Times New Roman', Times, serif
+}
+
+header, footer {
+    background-color: rgb(176, 203, 239);
+    text-align: center;
+    color: darkblue;
+}
+
+footer p {
+    font-style: italic;
+    font-weight: 700;
+    color: darkblue;
+}
+
+h1 {
+    text-shadow: 3px 3px 3px blue;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    color: darkblue;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+p,
+li {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #222;
+}
+
+a {
+    color: rgb(25, 38, 221);
+    text-decoration: underline;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+a:hover {
+    color: rgb(6, 113, 40);
+}
+
+a:active {
+    color: orange;
+}
+
+a:visited {
+    color: rgb(181, 26, 224);
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav {
+    background-color: rgb(251, 203, 203);
+}
+.content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.right-img {
+    width: 400px;
+    margin-left: 100px;
+}
+
+.img-3 {
+    width: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.photo {
+    width: 300px;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 10px;
+}
